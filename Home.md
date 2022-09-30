@@ -1,6 +1,8 @@
 Welcome to the bing-wallpaper wiki!
 
-**bing-wallpaper** project has Web Application, Windows Services Application included that based on .NET 6
+**bing-wallpaper** project has Web Application, Windows Services Application included that based on .NET 6.
+
+This app collects today's images provided by [BING.com](https://bing.com).
 
 ## Applications
 
